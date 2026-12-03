@@ -1,2 +1,2 @@
-# daikibo-equipment-health-dashboard
-Interactive Tableau dashboard monitoring equipment health from Daikibo factory telemetry data (Deloitte Data Analytics Job Simulation)
+Live dashboard: View on Tableau Public
+(https://public.tableau.com/app/profile/yogita.depolkar/viz/Equipmenthealthmonitoringdashboard/Dashboard1)
